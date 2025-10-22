@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://twitter.com/vinitpal_arora" target="blank"><img src="https://img.shields.io/twitter/follow/vinitpal_arora?logo=twitter&style=for-the-badge" alt="vinitpal_arora" /></a> </p>
 
-- 🔭 I’m currently working @ Proveway
+- 🔭 I’m currently working in stealth
 
 - 🌱 I’m currently improving my fullstack skills
 
